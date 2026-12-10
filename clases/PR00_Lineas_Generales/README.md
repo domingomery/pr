@@ -8,6 +8,8 @@
 * >> Lineamientos del uso de la IA del DCC [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR00_Lineas_Generales/extras/Lineamientos_uso_IA_en_el_DCC_2026_2.pdf)
 * >> Lineamientos del uso de la IA en Ingeniería UC [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR00_Lineas_Generales/extras/IA_en_la_formacion_Escuela_ING_2026-07-31.pdf)
 * > **Bibliografía** 
+* > **Clases Grabadas** 
+* >> Versión del curso 2025 [[YouTube]](https://youtube.com/playlist?list=PLilWJnCHHGl0zltHPdwrhDUo_E-cWpeuG&si)
 * --------------------------------------------------------- 
 ### 0.2 Bibliografía:
 * >> Elements of Statistical Learning (Hastie et al., 2008) [[Libro]](https://github.com/domingomery/pr/blob/main/clases/PR00_Lineas_Generales/extras/Elements_of_Statistical_Learning.pdf)
@@ -18,4 +20,4 @@
 ---
 
 
-Updated on 26-Nov-2026 at 15:12 by Domingo Mery
+Updated on 10-Dec-2026 at 12:20 by Domingo Mery

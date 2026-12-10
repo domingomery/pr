@@ -33,6 +33,8 @@
 * 0.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Deep Learning (Goodfellow, 2016) [[Libro]](http://www.deeplearningbook.org)
 * 0.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Computer Vision (Szeliski, 2022) [[Libro]](http://szeliski.org/Book/)
 * 0.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Computer Vision for X-ray Testing, Second Edition (Mery, Pieringer, 2021) [[Libro]](https://link.springer.com/book/10.1007/978-3-030-56769-9)
+* 0.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Clases Grabadas**
+* 0.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Versión del curso 2025 [[YouTube]](https://youtube.com/playlist?list=PLilWJnCHHGl0zltHPdwrhDUo_E-cWpeuG&si)
 * 0.1 &nbsp; ---------------------------------------------------------
 * 1.0 &nbsp; **MÓDULO PR.01.B**
 * 1.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; Metodología de Reconocimiento de Patrones**
@@ -286,4 +288,4 @@
 ---
 
 
-Updated on 26-Nov-2026 at 15:12 by Domingo Mery
+Updated on 10-Dec-2026 at 12:20 by Domingo Mery
