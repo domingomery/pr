@@ -9,7 +9,9 @@
 * >> Lineamientos del uso de la IA en Ingeniería UC [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR00_Lineas_Generales/extras/IA_en_la_formacion_Escuela_ING_2026-07-31.pdf)
 * > **Bibliografía** 
 * > **Clases Grabadas** 
-* >> Versión del curso 2025 [[YouTube]](https://youtube.com/playlist?list=PLilWJnCHHGl0zltHPdwrhDUo_E-cWpeuG&si)
+* >> Versión del curso 2024 [[YouTube]](https://youtube.com/playlist?list=PLilWJnCHHGl0zltHPdwrhDUo_E-cWpeuG&si)
+* > **Clases Grabadas** 
+* >> Repositorio de códigos en Google Colab [[Colab]](https://github.com/domingomery/visioncolab#pattern-recognition-1)
 * --------------------------------------------------------- 
 ### 0.2 Bibliografía:
 * >> Elements of Statistical Learning (Hastie et al., 2008) [[Libro]](https://github.com/domingomery/pr/blob/main/clases/PR00_Lineas_Generales/extras/Elements_of_Statistical_Learning.pdf)
@@ -20,4 +22,4 @@
 ---
 
 
-Updated on 10-Dec-2026 at 12:20 by Domingo Mery
+Updated on 11-Dec-2026 at 10:17 by Domingo Mery
