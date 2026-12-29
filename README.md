@@ -4,7 +4,7 @@
 (este material tambien esta disponible en las clases de cada capitulo)
 <hr/>
 
-### Clase 01 Ma. 11-Aug-2026:
+### Clase 01 Ma. 09-Mar-2027:
 * 1.0 &nbsp; **MÓDULO PR.01.A**
 * 1.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; ¿Qué es el Reconocimiento de Patrones?**
 * 1.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/presentaciones/PR01A_EjemploIntroductorio.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/presentaciones/pptx/PR01A_EjemploIntroductorio.pptx)
@@ -17,7 +17,7 @@
 * 1.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Visión humana / Visión por computador [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/extras/PR01A_Chihuahua_or_Muffin.pptx)
 <hr/>
 
-### Clase 02 Ju. 13-Aug-2026:
+### Clase 02 Ju. 11-Mar-2027:
 * 0.0 &nbsp; **MÓDULO PR.00.A**
 * 0.0 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 00: PRESENTACIÓN DEL CURSO**
 * 0.0 &nbsp; &nbsp; &nbsp; &nbsp;  ¿En qué consiste el curso?
@@ -46,7 +46,7 @@
 * 1.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Reconocimiento de patrones estadístico (Jain, 2009) [[Paper]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/extras/Jain_StatisticalPatternRecognition_2000.pdf)
 <hr/>
 
-### Clase 03 Ma. 18-Aug-2026:
+### Clase 03 Ma. 16-Mar-2027:
 * 1.0 &nbsp; **MÓDULO PR.01.C**
 * 1.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; Procesamiento de Imágenes**
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/presentaciones/PR01C_ProcesamientoImagenes.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/presentaciones/pptx/PR01C_ProcesamientoImagenes.pptx)
@@ -56,15 +56,17 @@
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplo de ecualización de histograma [[Colab]](https://colab.research.google.com/drive/1yYoH_UcDlqCXD-EMAI6moU9m7G7dScJ0)
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplos con máscaras (convolución con kernels) [[Colab]](https://colab.research.google.com/drive/1bkjxaD_d26MbwHeoHA2AxgkT37NNYnsQ)
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Visualización de histograma [[Matlab]](https://github.com/domingomery/pr/blob/main/clases/PR01_Introduccion/codigos/PR01C_HistogramVisualization.m)
-* 1.2 &nbsp; ---------------------------------------------------------
+<hr/>
+
+### Clase 04 Ju. 18-Mar-2027:
 * 1.2 &nbsp; **MÓDULO PR.E01**
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; Ejercicio PR.E01**
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E01 - Detección de ochos**
-* 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E01 [[Colab]](https://drive.google.com/file/d/1ggQHTkUjoNWpyTUfY6mlc0wvGbSME8uW/view?usp=sharing)
+* 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E01 [[Colab]](http://google.drive/osso)
 * 1.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E01 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 04 Ju. 20-Aug-2026:
+### Clase 05 Ma. 23-Mar-2027:
 * 2.0 &nbsp; **MÓDULO PR.02.A**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 02: EXTRACCIÓN &mdash; Características Geométricas**
 * 2.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/PR02A_CaracteristicasGeometricas.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/pptx/PR02A_CaracteristicasGeometricas.pptx)
@@ -76,22 +78,24 @@
 * 2.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Descriptores de Fourier [[Paper]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/extras/Fourier_Descriptors.pdf)
 <hr/>
 
-### Clase 05 Ma. 25-Aug-2026:
+### Clase 06 Ma. 30-Mar-2027:
 * 2.0 &nbsp; **MÓDULO PR.02.B**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 02: EXTRACCIÓN &mdash; Segmentación de Imágenes**
 * 2.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/PR02B_Segmentacion.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/pptx/PR02B_Segmentacion.pptx)
 * 2.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplo de detección de regiones [[Colab]](https://colab.research.google.com/drive/1tWpCZji-YhMFXQLg0OJ9L_UFb7jwD6Vg)
 * 2.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplo de detección de bordes [[Colab]](https://colab.research.google.com/drive/1rIbxOKFnoiOVOEKDVNCzM4JpL2M0hVUc)
 * 2.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplos de morfología [[Colab]](https://colab.research.google.com/drive/17of6vMplOQ5i1VVoUzkMCw8VEHx7EVp-)
-* 2.1 &nbsp; ---------------------------------------------------------
+<hr/>
+
+### Clase 07 Ju. 01-Apr-2027:
 * 2.1 &nbsp; **MÓDULO PR.E02**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; Ejercicio PR.E02**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E02 - Procesamiento de imágenes**
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E02 [[Colab]](https://drive.google.com/file/d/1b2e4flvUzb-NenvIdCkZ40V4yCysDSfq/view?usp=sharing)
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E02 [[Colab]](http://google.drive/osso)
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E02 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 06 Ju. 27-Aug-2026:
+### Clase 08 Ma. 06-Apr-2027:
 * 2.0 &nbsp; **MÓDULO PR.02.C**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 02: EXTRACCIÓN &mdash; Características Cromáticas**
 * 2.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/PR02C_CaracteristicasColor.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/pptx/PR02C_CaracteristicasColor.pptx)
@@ -108,7 +112,15 @@
 * 2.5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Comparación de características de textura [[Paper]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/extras/Randen_ComparativeTextures.pdf)
 <hr/>
 
-### Clase 07 Ma. 01-Sep-2026:
+### Clase 09 Ju. 08-Apr-2027:
+* 2.0 &nbsp; **MÓDULO PR.E03**
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; Ejercicio PR.E03**
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E03 - Clasificación de cubiertos**
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E03 [[Colab]](http://google.drive/osso)
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E03 [[Colab]](http://google.drive/osso)
+<hr/>
+
+### Clase 10 Ma. 13-Apr-2027:
 * 2.0 &nbsp; **MÓDULO PR.02.D**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 02: EXTRACCIÓN &mdash; HoG, LBP, SIFT**
 * 2.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/PR02D_HoG_LBP.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/presentaciones/pptx/PR02D_HoG_LBP.pptx)
@@ -123,23 +135,15 @@
 * 2.5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Lectura complementaria sobre LBP [[Paper]](http://www.scholarpedia.org/article/Local_Binary_Patterns)
 * 2.5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  SIFT [[Paper]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/extras/Lowe_SIFT.pdf)
 * 2.5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Crossing Line Profile (CLP) [[Paper]](https://github.com/domingomery/pr/blob/main/clases/PR02_Extraccion_de_Caracteristicas/extras/Mery_CrossingLineProfiles.pdf)
-<hr/>
-
-### Clase 08 Ju. 03-Sep-2026:
-* 2.0 &nbsp; **MÓDULO PR.E03**
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 01: INTRODUCCIÓN &mdash; Ejercicio PR.E03**
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E03 - Clasificación de cubiertos**
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E03 [[Colab]](https://drive.google.com/file/d/1Bh-857mi0oqspx1Hhycs7KvPhOwb_BMo/view?usp=sharing)
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E03 [[Colab]](https://drive.google.com/file/d/1hTKK15dXqguJZYXVAc3yfaK_EZzrRv3Q/view?usp=sharing)
 * 2.1 &nbsp; ---------------------------------------------------------
 * 2.0 &nbsp; **MÓDULO PR.E04**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 02: EXTRACCIÓN &mdash; Ejercicio PR.E04**
 * 2.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E04 - Clasificación de texturas**
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E04 [[Colab]](https://drive.google.com/file/d/1TtElEerPx_TgU51s4PpD8KBSWX49ygJf/view?usp=sharing)
-* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E04 [[Colab]](https://drive.google.com/file/d/1V-UqxpTQcRP62lUvFbCw5JOsXP_rmhYo/view?usp=sharing)
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E04 [[Colab]](http://google.drive/osso)
+* 2.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E04 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 09 Ma. 06-Oct-2026:
+### Clase 11 Ju. 15-Apr-2027:
 * 3.0 &nbsp; **MÓDULO PR.03.A**
 * 3.0 &nbsp; &nbsp; &nbsp; &nbsp; **Cap. 03: SELECCIÓN  &mdash;   (Clean, SFS, Fisher, Exhaustiva, B&B, etc.)**
 * 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR03_Seleccion_de_Caracteristicas/presentaciones/PR03A_SeleccionCaracteristicas.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR03_Seleccion_de_Caracteristicas/presentaciones/pptx/PR03A_SeleccionCaracteristicas.pptx)
@@ -152,7 +156,15 @@
 * 3.4 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Libreria mlxtend [[Python]](http://rasbt.github.io/mlxtend/user_guide/feature_selection/SequentialFeatureSelector/)
 <hr/>
 
-### Clase 10 Ju. 08-Oct-2026:
+### Clase 12 Ma. 20-Apr-2027:
+* 3.0 &nbsp; **MÓDULO PR.E05**
+* 3.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 03: EXTRACCIÓN &mdash; Ejercicio PR.E05**
+* 3.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E05 - Reconocimiento de dígitos**
+* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E05 [[Colab]](http://google.drive/osso)
+* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E05 [[Colab]](http://google.drive/osso)
+<hr/>
+
+### Clase 13 Ju. 22-Apr-2027:
 * 2.0 &nbsp; **MÓDULO PR.03.B**
 * 3.3 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 03: SELECCIÓN  &mdash;  Transformación de características (PCA)**
 * 3.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR03_Seleccion_de_Caracteristicas/presentaciones/PR03B_PCA.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR03_Seleccion_de_Caracteristicas/presentaciones/pptx/PR03B_PCA.pptx)
@@ -167,21 +179,15 @@
 * 3.3 &nbsp; &nbsp; &nbsp; &nbsp;  Base de Datos de la Tarea 02 [[BD]](https://drive.google.com/file/d/16Zs_DQljQ6Lmtt3HCgsuD1mgABmB0gPU/view?usp=sharing)
 <hr/>
 
-### Clase 11 Ma. 13-Oct-2026:
-* 3.0 &nbsp; **MÓDULO PR.E05**
-* 3.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 03: EXTRACCIÓN &mdash; Ejercicio PR.E05**
-* 3.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E05 - Reconocimiento de dígitos**
-* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E05 [[Colab]](https://drive.google.com/file/d/1r0fCKFGrgEEEBzBF7Q4N7wyAChJN9SRf/view?usp=sharing)
-* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E05 [[Colab]](https://drive.google.com/file/d/1w1hO-E1F-FHiFO-jU66ebOG9xuBdCvU9/view?usp=sharing)
-* 3.1 &nbsp; ---------------------------------------------------------
+### Clase 14 Ma. 04-May-2027:
 * 3.1 &nbsp; **MÓDULO PR.E06**
 * 3.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 03: EXTRACCIÓN &mdash; Ejercicio PR.E06**
 * 3.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E06 - Selección y Transformación**
-* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E06 [[Colab]](https://drive.google.com/file/d/1mNyNT3QT270Bq7I87A64PNiRkHV2AW57/view?usp=sharing)
-* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E06 [[Colab]](https://drive.google.com/file/d/1yfI9y7TLySVNT3DMgrZ96aFJ-o-Gv8Of/view?usp=sharing)
+* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E06 [[Colab]](http://google.drive/osso)
+* 3.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E06 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 12 Ma. 20-Oct-2026:
+### Clase 15 Ju. 06-May-2027:
 * 4.0 &nbsp; **MÓDULO PR.04.A**
 * 4.2 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash;  Clasificadores básicos (KNN, Dmin, LDA, QDA, etc.)**
 * 4.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04A_ClasificadoresBasicos.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/pptx/PR04A_ClasificadoresBasicos.pptx)
@@ -192,7 +198,7 @@
 * 4.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Visualización del espacio de características [[Colab]](https://drive.google.com/file/d/1-iQyTfsxiFZXSw5Dlw0te9W6grJZde8u/view?usp=sharing)
 <hr/>
 
-### Clase 13 Ju. 22-Oct-2026:
+### Clase 16 Ma. 11-May-2027:
 * 4.3 &nbsp; **MÓDULO PR.04.B**
 * 4.3 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash;  Redes neuronales**
 * 4.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04B_RedesNeuronales.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/pptx/PR04B_RedesNeuronales.pptx)
@@ -202,15 +208,17 @@
 * 3.2 &nbsp; &nbsp; &nbsp; &nbsp;  **Material de apoyo para la clase**
 * 4.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Algoritmo Backpropagation [[Apuntes]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04B_BackPropagation.pdf)
 * 4.3 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Libro: Neural Networks and Deep Learning [[Book]](https://link.springer.com/book/10.1007%2F978-3-319-94463-0)
-* 4.1 &nbsp; ---------------------------------------------------------
+<hr/>
+
+### Clase 17 Ju. 13-May-2027:
 * 4.0 &nbsp; **MÓDULO PR.E07**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash; Ejercicio PR.E07**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E07**
-* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E07 [[Colab]](https://drive.google.com/file/d/1wIIHPH442_kTqXMdGPJI-N2fqgHXWINb/view?usp=sharing)
+* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E07 [[Colab]](http://google.drive/osso)
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E07 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 14 Ma. 27-Oct-2026:
+### Clase 18 Ma. 25-May-2027:
 * 4.4 &nbsp; **MÓDULO PR.04.C**
 * 4.4 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash;  Support vector machines**
 * 4.4 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04C_SVM.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/pptx/PR04C_SVM.pptx)
@@ -222,26 +230,26 @@
 * 4.4 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorial de SVM en python [[YouTube]](https://www.youtube.com/watch?v=N1vOgolbjSc)
 <hr/>
 
-### Clase 15 Ju. 29-Oct-2026:
+### Clase 19 Ju. 27-May-2027:
 * 4.1 &nbsp; **MÓDULO PR.E08**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash; Ejercicio PR.E08**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E08**
-* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E08 [[Colab]](https://drive.google.com/file/d/1pDWF8NWoa-7Qka_bkv73Ud3sQji9vHUJ/view?usp=sharing)
+* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E08 [[Colab]](http://google.drive/osso)
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E08 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 16 Ma. 03-Nov-2026:
+### Clase 20 Ma. 01-Jun-2027:
 * 4.6 &nbsp; **MÓDULO PR.04.D**
 * 4.6 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash;  Clustering y Bag of words**
 * 4.6 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04D_Clustering.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/pptx/PR04D_Clustering.pptx)
 * 4.6 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplo de Bag of Words [[Colab]](https://drive.google.com/file/d/1fGm6LJe4vI6-jg6wY4UdU8H8IMtWTWnf/view?usp=sharing)
 <hr/>
 
-### Clase 17 Ju. 05-Nov-2026:
+### Clase 21 Ju. 03-Jun-2027:
 * 4.6 &nbsp; **AYUDANTIA INTERROGACIÓN I2**
 <hr/>
 
-### Clase 18 Ju. 12-Nov-2026:
+### Clase 22 Ma. 08-Jun-2027:
 * 5.3 &nbsp; **MÓDULO PR.05.A**
 * 5.3 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 05: EVALUACIÓN &mdash; Estimación de metricas**
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Qué es evaluación de desempeño? [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR05_Evaluacion/presentaciones/PR05A_EsquemaGeneral.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR05_Evaluacion/presentaciones/pptx/PR05A_EsquemaGeneral.pptx)
@@ -253,7 +261,7 @@
 * 5.4 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Material de apoyo: Machine Learning Yearing (Libro) [[Book]](https://github.com/domingomery/pr/blob/main/clases/PR05_Evaluacion/papers/NG-MLY01_13.pdf)
 <hr/>
 
-### Clase 19 Ma. 17-Nov-2026:
+### Clase 23 Ju. 10-Jun-2027:
 * 5.0 &nbsp; **MÓDULO PR.05.A**
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 05: EVALUACIÓN &mdash; Métricas de Desempeño**
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación
@@ -263,31 +271,33 @@
 * 5.2 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Métricas de Genuinos vs. Impostores [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR05_Evaluacion/presentaciones/PR05B_Understanding-Biometric-Performance-Evaluation.pdf)
 <hr/>
 
-### Clase 20 Ju. 19-Nov-2026:
+### Clase 24 Ma. 15-Jun-2027:
 * 4.0 &nbsp; **MÓDULO PR.E09**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash; Ejercicio PR.E09**
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E09**
-* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E09 [[Colab]](https://drive.google.com/file/d/19ehAG78rXBTn9j6BDB_suQ2Z3267ho1i/view?usp=sharing)
+* 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E09 [[Colab]](http://google.drive/osso)
 * 4.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E09 [[Colab]](http://google.drive/osso)
-* 4.1 &nbsp; ---------------------------------------------------------
+<hr/>
+
+### Clase 25 Ju. 17-Jun-2027:
 * 5.1 &nbsp; **MÓDULO PR.E10**
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 05: EVALUACIÓN &mdash; Ejercicio PR.E10**
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp;  **Ejercicio PR.E10**
-* 5.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E10 [[Colab]](https://drive.google.com/file/d/1IX8umvGKF7j-VF08hw5BhMAGRIRm7FSr/view?usp=sharing)
+* 5.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Enunciado PR.E10 [[Colab]](http://google.drive/osso)
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Solución PR.E10 [[Colab]](http://google.drive/osso)
 <hr/>
 
-### Clase 21 Ma. 24-Nov-2026:
+### Clase 26 Ma. 22-Jun-2027:
 * 4.6 &nbsp; **MÓDULO PR.04.E**
 * 4.6 &nbsp; &nbsp; &nbsp; &nbsp;  **Cap. 04: CLASIFICACIÓN &mdash;  Deep Learning**
 * 4.5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Presentación [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04E_CNN.pdf) [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/pptx/PR04E_CNN.pptx)
 * 4.5 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Python: Ejemplo CNN basico (ojo vs. nariz) [[Colab]](https://drive.google.com/file/d/1zXkffKtspfIrLIdxLeEGx0uxeSnyd0B-/view)
 <hr/>
 
-### Clase 22 Ju. 26-Nov-2026:
+### Clase 27 Ju. 24-Jun-2027:
 * 5.1 &nbsp; **AYUDANTIA EXAMEN**
 * 5.1 &nbsp; &nbsp; &nbsp; &nbsp;  Ejercicios de desarrollo para el examen final [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR05_Evaluacion/extras/2026-2-Ayudantia.pdf)
 ---
 
 
-Updated on 11-Dec-2026 at 10:17 by Domingo Mery
+Updated on 29-Dec-2026 at 10:30 by Domingo Mery

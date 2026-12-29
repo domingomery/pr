@@ -8,7 +8,7 @@
 * **MÓDULO PR.E10** 
 * > **Cap. 05: EVALUACIÓN &mdash; Ejercicio PR.E10** 
 * > **Ejercicio PR.E10** 
-* >> Enunciado PR.E10 [[Colab]](https://drive.google.com/file/d/1IX8umvGKF7j-VF08hw5BhMAGRIRm7FSr/view?usp=sharing)
+* >> Enunciado PR.E10 [[Colab]](http://google.drive/osso)
 * >> Solución PR.E10 [[Colab]](http://google.drive/osso)
 * **AYUDANTIA EXAMEN** 
 * > Ejercicios de desarrollo para el examen final [[PDF]](https://github.com/domingomery/pr/blob/main/clases/PR05_Evaluacion/extras/2026-2-Ayudantia.pdf)
@@ -18,4 +18,4 @@
 ---
 
 
-Updated on 11-Dec-2026 at 10:17 by Domingo Mery
+Updated on 29-Dec-2026 at 10:30 by Domingo Mery

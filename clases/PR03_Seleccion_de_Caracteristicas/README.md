@@ -6,14 +6,13 @@
 * >> Material de apoyo: Paper - Introducción a la selección de características [[Paper]](https://github.com/domingomery/pr/blob/main/clases/PR03_Seleccion_de_Caracteristicas/presentaciones/PR03_FeatureSelection.pdf)
 * > **Cap. 03: EXTRACCIÓN &mdash; Ejercicio PR.E05** 
 * > **Ejercicio PR.E05 - Reconocimiento de dígitos** 
-* >> Enunciado PR.E05 [[Colab]](https://drive.google.com/file/d/1r0fCKFGrgEEEBzBF7Q4N7wyAChJN9SRf/view?usp=sharing)
-* >> Solución PR.E05 [[Colab]](https://drive.google.com/file/d/1w1hO-E1F-FHiFO-jU66ebOG9xuBdCvU9/view?usp=sharing)
-* --------------------------------------------------------- 
+* >> Enunciado PR.E05 [[Colab]](http://google.drive/osso)
+* >> Solución PR.E05 [[Colab]](http://google.drive/osso)
 * **MÓDULO PR.E06** 
 * > **Cap. 03: EXTRACCIÓN &mdash; Ejercicio PR.E06** 
 * > **Ejercicio PR.E06 - Selección y Transformación** 
-* >> Enunciado PR.E06 [[Colab]](https://drive.google.com/file/d/1mNyNT3QT270Bq7I87A64PNiRkHV2AW57/view?usp=sharing)
-* >> Solución PR.E06 [[Colab]](https://drive.google.com/file/d/1yfI9y7TLySVNT3DMgrZ96aFJ-o-Gv8Of/view?usp=sharing)
+* >> Enunciado PR.E06 [[Colab]](http://google.drive/osso)
+* >> Solución PR.E06 [[Colab]](http://google.drive/osso)
 ### 3.2 Algoritmos de selección:
 * >> Python: Ejemplo de selección de características [[Colab]](https://drive.google.com/file/d/1VH6IIkTEU9FAHYWxIxDsP33JEsueM5C_/view?usp=sharing)
 * > **Material de apoyo para la clase** 
@@ -40,4 +39,4 @@
 ---
 
 
-Updated on 11-Dec-2026 at 10:17 by Domingo Mery
+Updated on 29-Dec-2026 at 10:30 by Domingo Mery

@@ -1,21 +1,19 @@
 
 # Capitulo 04: Clasificacion
 ### 4.1 Introduccion:
-* --------------------------------------------------------- 
 * > **Cap. 04: CLASIFICACIÓN &mdash; Ejercicio PR.E07** 
 * > **Ejercicio PR.E07** 
-* >> Enunciado PR.E07 [[Colab]](https://drive.google.com/file/d/1wIIHPH442_kTqXMdGPJI-N2fqgHXWINb/view?usp=sharing)
+* >> Enunciado PR.E07 [[Colab]](http://google.drive/osso)
 * >> Solución PR.E07 [[Colab]](http://google.drive/osso)
 * **MÓDULO PR.E08** 
 * > **Cap. 04: CLASIFICACIÓN &mdash; Ejercicio PR.E08** 
 * > **Ejercicio PR.E08** 
-* >> Enunciado PR.E08 [[Colab]](https://drive.google.com/file/d/1pDWF8NWoa-7Qka_bkv73Ud3sQji9vHUJ/view?usp=sharing)
+* >> Enunciado PR.E08 [[Colab]](http://google.drive/osso)
 * >> Solución PR.E08 [[Colab]](http://google.drive/osso)
 * > **Cap. 04: CLASIFICACIÓN &mdash; Ejercicio PR.E09** 
 * > **Ejercicio PR.E09** 
-* >> Enunciado PR.E09 [[Colab]](https://drive.google.com/file/d/19ehAG78rXBTn9j6BDB_suQ2Z3267ho1i/view?usp=sharing)
+* >> Enunciado PR.E09 [[Colab]](http://google.drive/osso)
 * >> Solución PR.E09 [[Colab]](http://google.drive/osso)
-* --------------------------------------------------------- 
 ### 4.2 Clasificadores basicos:
 * > **Cap. 04: CLASIFICACIÓN &mdash;  Clasificadores básicos (KNN, Dmin, LDA, QDA, etc.)** 
 * >> Presentación [[PPT]](https://github.com/domingomery/pr/blob/main/clases/PR04_Clasificacion/presentaciones/PR04A_ClasificadoresBasicos.*)
@@ -55,4 +53,4 @@
 ---
 
 
-Updated on 11-Dec-2026 at 10:17 by Domingo Mery
+Updated on 29-Dec-2026 at 10:30 by Domingo Mery
